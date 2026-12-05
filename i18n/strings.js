@@ -29,8 +29,8 @@
     },
     "meta.description": {
       en: "Simplify neighborhood life — local services and shared workflows, in one community.",
-      te: "మీరున్న చోటికే మీకు కావాల్సిన services అన్నీ సులువుగా, దగ్గరగా.",
-      kn: "ನೀವಿರುವ ಜಾಗಕ್ಕೇ ನಿಮಗೆ ಬೇಕಾದ services ಎಲ್ಲಾ ಸುಲಭವಾಗಿ, ಹತ್ತಿರದಲ್ಲಿ.",
+      te: "మీరున్న చోటికే మీకు కావాల్సినవన్నీ సులువుగా, దగ్గరగా",
+      kn: "ನೀವಿರುವ ಜಾಗಕ್ಕೇ ನಿಮಗೆ ಬೇಕಾದ ಎಲ್ಲವೂ ಸುಲಭವಾಗಿ, ಹತ್ತಿರದಲ್ಲಿ.",
     },
     "meta.ogImageAlt": {
       en: "Zonited — everything you need, around you",
@@ -107,8 +107,8 @@
 
     "zonity.eyebrow": {
       en: "What it means for you",
-      te: "మీకు ఇలా ఉపయోగపడుతుంది",
-      kn: "ನಿಮಗೆ ಹೀಗೆ ಉಪಯೋಗವಾಗುತ್ತದೆ",
+      te: "ప్రతిరోజూ మీకు ఉపయోగం",
+      kn: "ನಿಮಗೆ ಪ್ರತಿರೋಜೂ ಉಪಯೋಗವಾಗುತ್ತದೆ",
     },
     "zonity.heading": {
       en: "How your neighborhood comes together",
@@ -373,8 +373,8 @@
     },
     "about.caption": {
       en: "Same local map with different mixes of services for homes and workspaces.",
-      te: "ఇళ్లు, కార్యాలయాల కోసం వేర్వేరు సేవల combinationsతో అదే జోనిటి విధానం.",
-      kn: "ಮನೆಗಳು, ಕಚೇರಿಗಳಿಗೆ ವಿವಿಧ ಸೇವೆಗಳ ಮಿಶ್ರಣದೊಂದಿಗೆ ಅದೇ ಸ್ಥಳೀಯ ಮ್ಯಾಪ್.",
+      te: "ఇల్లు అయినా, కార్యాలయం అయినా — కావాల్సినవి వేరు, జోనిటి విధానం ఒకటే.",
+      kn: "ಮನೆಗಳು, ಕಚೇರಿಗಳಿಗೆ — ವಿವಿಧ ಸೇವೆಗಳು, ಜೋನಿಟಿಯ ಕಾರ್ಯವಿಧಾನವೇ.",
     },
     "about.sealAlt": {
       en: "Zonited mark — people connected as a Z",
