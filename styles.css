@@ -114,12 +114,32 @@ a { color: inherit; text-decoration: none; }
   height: 52px;
   border-radius: 50%;
 }
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+  /* Lift the name so the tagline sits in the lower half of the mark. */
+  transform: translateY(-5px);
+}
 .brand-text {
   font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
   font-size: 1.02rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  line-height: 1;
   color: var(--brand-burgundy);
+}
+.brand-tagline {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  color: color-mix(in srgb, var(--brand-burgundy) 72%, var(--text));
+  white-space: nowrap;
 }
 .topnav {
   display: inline-flex;
@@ -866,10 +886,14 @@ h1 {
     top: 8px;
   }
   .brand { gap: 6px; min-width: 0; }
+  .brand-lockup { transform: translateY(-2px); }
   .brand-mark { width: 36px; height: 36px; flex-shrink: 0; }
   .brand-text {
     display: inline;
     font-size: 0.92rem;
+  }
+  .brand-tagline {
+    font-size: 0.58rem;
   }
   .topnav {
     flex-wrap: nowrap;
@@ -924,6 +948,8 @@ h1 {
 }
 
 @media (max-width: 560px) {
+  .brand-lockup { transform: none; }
+  .brand-tagline { display: none; }
   .page-shell { width: min(100% - 18px, 1040px); padding-top: 12px; padding-bottom: 16px; }
   .page-shell-foot { padding-bottom: 14px; }
   .about-seal { margin-top: 28px; gap: 12px; }
