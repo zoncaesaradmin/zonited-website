@@ -119,7 +119,10 @@
       var key = el.getAttribute("data-i18n-wa");
       var prefill = t(key, lang);
       if (!prefill) return;
-      el.setAttribute("href", I.WA_PREFIX + encodeURIComponent(prefill));
+      var prefix = key.indexOf("cta.provider") === 0 && I.WA_PROVIDER_PREFIX
+        ? I.WA_PROVIDER_PREFIX
+        : I.WA_PREFIX;
+      el.setAttribute("href", prefix + encodeURIComponent(prefill));
     });
 
     syncLangControl(lang);

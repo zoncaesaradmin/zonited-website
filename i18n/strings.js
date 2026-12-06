@@ -7,11 +7,13 @@
  */
 (function (global) {
   var WA = "https://wa.me/918310880446?text=";
+  var WA_PROVIDER = "https://wa.me/919652735159?text=";
 
   global.ZonitedI18n = global.ZonitedI18n || {};
   global.ZonitedI18n.STORAGE_KEY = "zonited-lang";
   global.ZonitedI18n.DEFAULT_LANG = "en";
   global.ZonitedI18n.WA_PREFIX = WA;
+  global.ZonitedI18n.WA_PROVIDER_PREFIX = WA_PROVIDER;
 
   // Order by language code (en, kn, te) — stable, neutral default for the select.
   // short = closed topbar chip (native script / 3-unit form); label = open menu name
@@ -100,9 +102,9 @@
       kn: "ಪ್ರೊವೈಡರ್ ಆಗಿ",
     },
     "cta.provider.prefill": {
-      en: "Hi, I would like to register interest as a partner / operator / vendor for Zonity.",
-      te: "హాయ్, నేను జోనిటికి భాగస్వామి / ఆపరేటర్ / విక్రేతగా ఆసక్తి నమోదు చేయాలనుకుంటున్నాను.",
-      kn: "ಹಾಯ್, ನಾನು ಜೋನಿಟಿಗೆ ಪಾಲುದಾರ / ಆಪರೇಟರ್ / ಮಾರಾಟಗಾರರಾಗಿ ಆಸಕ್ತಿ ನೋಂದಾಯಿಸಲು ಬಯಸುತ್ತೇನೆ.",
+      en: "Hi, I would like to register interest as a provider for Zonity.",
+      te: "హాయ్, నేను జోనిటికి ప్రొవైడర్ అవ్వాలనుకుంటున్నాను.",
+      kn: "ಹಾಯ್, ನಾನು ಜೋನಿಟಿಗೆ ಪ್ರೊವೈಡರ್ ಆಗಿ ಆಸಕ್ತಿ ನೋಂದಾಯಿಸಲು ಬಯಸುತ್ತೇನೆ.",
     },
 
     "zonity.eyebrow": {
