@@ -1,8 +1,0 @@
-{
-  "name": "zonited-brand-scripts",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "sharp": "^0.34.4"
-  }
-}
