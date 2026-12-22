@@ -16,11 +16,11 @@ This site introduces the company and those brands. Product pages, WhatsApp inter
 | Path | File |
 |---|---|
 | `/` | `index.html` |
-| `/zonity` | `zonity.html` |
-| `/zoneon` | `zoneon.html` |
 | `/privacy` | `privacy.html` |
 
-Cloudflare Pages serves the `.html` files at the extensionless paths.
+Zonity and Zoneon links on this site go directly to `zonity.in` and `zoneon.net`.
+
+Cloudflare Pages serves `privacy.html` at `/privacy`.
 
 ## Deploy with Cloudflare Pages
 
@@ -35,7 +35,7 @@ Cloudflare Pages serves the `.html` files at the extensionless paths.
 make serve
 ```
 
-`make serve` uses a plain file server, so open `zonity.html`, `zoneon.html`, and `privacy.html` directly. On Cloudflare, those pages are also available as `/zonity`, `/zoneon`, and `/privacy`.
+`make serve` uses a plain file server, so open `privacy.html` directly. On Cloudflare, that page is also available as `/privacy`.
 
 ## Search and sharing metadata
 
